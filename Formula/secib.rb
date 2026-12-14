@@ -5,12 +5,12 @@
 class Secib < Formula
   desc "CLI for the NPL SECIB gateway + MCP companion"
   homepage "https://github.com/Karugency97/secib-cli"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Karugency97/secib-cli/releases/download/v0.1.0/secib_0.1.0_darwin_amd64.tar.gz"
-      sha256 "a12ab7b3304b0382768bdf60172535604e030e2f7b025c8ebc0117c00f38e950"
+      url "https://github.com/Karugency97/secib-cli-releases/releases/download/v0.2.0/secib_0.2.0_darwin_amd64.tar.gz"
+      sha256 "87c3d110c8a4c8c60f0fc0add927b0be543b0cb4f0c9f72a750a550267582d77"
 
       define_method(:install) do
         bin.install "secib"
@@ -18,8 +18,8 @@ class Secib < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Karugency97/secib-cli/releases/download/v0.1.0/secib_0.1.0_darwin_arm64.tar.gz"
-      sha256 "144bd1608055aaf0e7dfa5a4c0fb5f01fa7df9da9f333c8f6a65fcdeedd070bc"
+      url "https://github.com/Karugency97/secib-cli-releases/releases/download/v0.2.0/secib_0.2.0_darwin_arm64.tar.gz"
+      sha256 "64a5d52a1b36c70b379e70b285c1378798ae813c88620b1f954e8d6681993d7d"
 
       define_method(:install) do
         bin.install "secib"
@@ -30,16 +30,16 @@ class Secib < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Karugency97/secib-cli/releases/download/v0.1.0/secib_0.1.0_linux_amd64.tar.gz"
-      sha256 "c7b5c923ca56b42868f8ba41982348734bbfd8e3694949edd337aaf5e43cad18"
+      url "https://github.com/Karugency97/secib-cli-releases/releases/download/v0.2.0/secib_0.2.0_linux_amd64.tar.gz"
+      sha256 "c65fa331e6e8220d170ea9f7302555f3e2ec6e79bd948ebc75ad27f8943002af"
       define_method(:install) do
         bin.install "secib"
         bin.install "secib-mcp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Karugency97/secib-cli/releases/download/v0.1.0/secib_0.1.0_linux_arm64.tar.gz"
-      sha256 "d3517d49105ec6a53313ca4150fe7ee84c8f24cfcad4395d79879e4b7a7782f4"
+      url "https://github.com/Karugency97/secib-cli-releases/releases/download/v0.2.0/secib_0.2.0_linux_arm64.tar.gz"
+      sha256 "104a44bc5ca45c4991c1a6b7efcd7083a760d9e6673b8f43c94e712da29ca269"
       define_method(:install) do
         bin.install "secib"
         bin.install "secib-mcp"
